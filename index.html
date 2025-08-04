@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembuat Link Pelacak</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Buat Link Pelacak</h1>
+  <input type="text" id="targetUrl" placeholder="Masukkan URL tujuan...">
+  <button onclick="createTrackingLink()">Buat Link</button>
+
+  <h2>Link Pelacak:</h2>
+  <p id="trackingLink"></p>
+  <button id="copyBtn" style="display:none;" onclick="copyLink()">Copy Link</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
